@@ -9,6 +9,7 @@ docker compose up --build -d
 ```
 
 - JupyterLab: http://localhost:8888
+- Spark application UI (Jobs/DAG): http://localhost:4040/jobs/ while a notebook Spark session is active
 - Adminer SQL page: http://localhost:8081
 - PostgreSQL: `localhost:5432`
 

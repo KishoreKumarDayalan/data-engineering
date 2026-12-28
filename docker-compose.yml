@@ -84,6 +84,7 @@ services:
         condition: service_healthy
     ports:
       - "8888:8888"
+      - "127.0.0.1:4040:4040"
     volumes:
       - ./notebook:/opt/spark-notebooks
       - ./data:/opt/spark-data
